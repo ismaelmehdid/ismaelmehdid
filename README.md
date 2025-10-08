@@ -1,6 +1,6 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> I'm Ismaël Mehdid</h1>
 
-🌱 Currently a **Software Engineer Intern** at **[Bluco](https://www.bluco.ai/fr)**
+🌱 Currently a **Software Engineering Student** at **[School 42 Paris](http://42.fr/)**
   
 ## Connect with me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=20)](https://www.linkedin.com/in/ismaelmehdid/)
