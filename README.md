@@ -21,7 +21,3 @@
 
 ## Environment
 ![MacOS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white) ![VScode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-
-
-
-![ismaelmehdid's stats](https://github-readme-stats.vercel.app/api?username=ismaelmehdid&show_icons=true&theme=tokyonight)
